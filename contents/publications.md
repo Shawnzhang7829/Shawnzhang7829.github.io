@@ -3,7 +3,7 @@
 - [![Scopus](https://img.shields.io/badge/Scopus-%23FF6A00?style=flat&logo=scopus&logoColor=white)](https://www.scopus.com/authid/detail.uri?authorId=57349228300) : <a href="https://www.scopus.com/authid/detail.uri?authorId=57349228300" style="color:black; text-decoration:none;">57349228300</a>
 - [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-blue?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=GW_6fuUAAAAJ)
 - [![ResearchGate](https://img.shields.io/badge/ResearchGate-%2362A94E?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Shuyang-Zhang-17/research)
-- [![PubScan](https://img.shields.io/badge/PubScan-%230E7C86?style=flat&logoColor=white)](https://pubscan.org/0000-0002-3677-1363)
+- [![PubScan](https://img.shields.io/badge/PubScan-%230E7C86?style=flat&logoColor=white)](https://pubscan.org/0000-0002-3677-1363) : <a href="https://pubscan.org/0000-0002-3677-1363" style="color:black; text-decoration:none;">0000-0002-3677-1363</a>
 
 <br>
 
