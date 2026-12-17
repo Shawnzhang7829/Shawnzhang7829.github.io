@@ -159,7 +159,8 @@ section .main-body{
     aspect-ratio: auto;
     object-fit: contain;
     border: 0;
-    margin-left: 0.9rem;
+    flex: none;
+    margin-right: 0.6rem;
 }
 
 .tool-card .tool-title i {
