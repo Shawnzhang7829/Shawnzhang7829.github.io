@@ -1,5 +1,5 @@
 <div class="tool-grid">
-  <a class="tool-card" href="https://shawnzhang7829.github.io/FutureWeather.sg/" target="_blank" rel="noopener">
+  <a class="tool-card" href="https://city-syntax.github.io/FutureWeather.sg/" target="_blank" rel="noopener">
     <img src="toolsimage/futureweather_sg.jpg" alt="Future weather.sg">
     <div class="tool-title">Future weather.sg<i class="bi bi-box-arrow-up-right"></i></div>
   </a>
